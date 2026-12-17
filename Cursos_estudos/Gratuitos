@@ -1,0 +1,95 @@
+# Cursos Gratuitos
+
+Catálogo de cursos e conteúdos educacionais gratuitos relacionados à programação, tecnologia e Ciência da Computação.
+
+**Legenda de certificado**
+- `Gratuito`: curso e certificado gratuitos, conforme a informação disponível na página oficial.
+- `Pode ser pago`: acesso ao conteúdo gratuito, mas certificado verificado ou recursos específicos podem exigir pagamento.
+- `A confirmar`: a política pode variar por curso, turma ou período.
+
+> A gratuidade pode mudar. Confira as condições na página oficial antes da matrícula.
+
+## 1. Lógica de programação e fundamentos
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Curso em Vídeo | Algoritmos e Lógica de Programação | Iniciante | Português | Variáveis, condições, repetições e pensamento algorítmico | A confirmar na plataforma | [Acessar](https://www.cursoemvideo.com/) |
+| Harvard | CS50x – Introduction to Computer Science | Iniciante | Inglês (legendas podem variar) | Fundamentos de computação, C, Python, SQL, estruturas de dados e desenvolvimento web | **Gratuito** certificado CS50 mediante requisitos; certificado verificado edX é opcional e pago | [Curso](https://cs50.harvard.edu/x/) · [Certificado](https://cs50.harvard.edu/x/certificate/) |
+
+## 2. Python e programação
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Curso em Vídeo | Python 3 – Mundo 1, 2 e 3 | Iniciante a intermediário | Português | Fundamentos, controle de fluxo, estruturas de dados e prática | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+| Kaggle | Python | Iniciante | Inglês | Sintaxe, funções, booleanos, listas e exercícios interativos | Conclusão na plataforma; verificar regras atuais | [Kaggle Learn](https://www.kaggle.com/learn) |
+| freeCodeCamp | Scientific Computing with Python | Iniciante a intermediário | Inglês | Python, estruturas de dados, algoritmos e projetos | Certificação gratuita mediante conclusão dos projetos | [Currículo](https://www.freecodecamp.org/learn/scientific-computing-with-python/) |
+
+## 3. Desenvolvimento web
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| MDN / Mozilla | Learn Web Development | Iniciante | Inglês (algumas traduções disponíveis) | HTML, CSS, JavaScript, acessibilidade e fundamentos web | Material gratuito; sem certificado profissional padrão | [Aprender Web](https://developer.mozilla.org/en-US/docs/Learn_web_development) |
+| The Odin Project | Foundations | Iniciante | Inglês | Ferramentas, Git, HTML, CSS, JavaScript e projetos | Sem certificado tradicional; currículo e projetos gratuitos | [Currículo](https://www.theodinproject.com/paths/foundations) |
+| freeCodeCamp | Responsive Web Design | Iniciante | Inglês | HTML, CSS, design responsivo e projetos | Certificação gratuita mediante conclusão | [Currículo](https://www.freecodecamp.org/learn/2022/responsive-web-design/) |
+| Curso em Vídeo | HTML5 e CSS3 | Iniciante | Português | Estruturação e estilização de páginas | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+
+## 4. Java, C e C++
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Curso em Vídeo | Java Básico e Java POO | Iniciante a intermediário | Português | Sintaxe Java e orientação a objetos | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+| freeCodeCamp | Relational Database / cursos de programação | Iniciante | Inglês | Fundamentos de programação e prática por projetos | Certificações gratuitas em trilhas específicas | [Learn](https://www.freecodecamp.org/learn/) |
+| Harvard | CS50x | Iniciante | Inglês | Inclui C e fundamentos de programação de baixo nível | Certificado CS50 gratuito mediante requisitos | [CS50x](https://cs50.harvard.edu/x/) |
+
+## 5. Banco de dados e SQL
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Curso em Vídeo | MySQL | Iniciante | Português | Banco de dados relacional e SQL | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+| Kaggle | Intro to SQL e Advanced SQL | Iniciante a intermediário | Inglês | Consultas, filtros, junções e SQL avançado | Conclusão na plataforma; verificar regras atuais | [Kaggle Learn](https://www.kaggle.com/learn) |
+| freeCodeCamp | Relational Database | Iniciante a intermediário | Inglês | PostgreSQL, Bash, Git e modelagem relacional | Certificação gratuita mediante projetos | [Currículo](https://www.freecodecamp.org/learn/relational-database/) |
+
+## 6. Dados e inteligência artificial
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Kaggle | Pandas | Iniciante | Inglês | Manipulação e análise de dados com Python | Conclusão na plataforma; verificar regras atuais | [Kaggle Learn](https://www.kaggle.com/learn) |
+| Kaggle | Intro to Machine Learning | Iniciante | Inglês | Conceitos e primeiros modelos de machine learning | Conclusão na plataforma; verificar regras atuais | [Kaggle Learn](https://www.kaggle.com/learn) |
+| Microsoft Learn | Trilhas de IA e dados | Iniciante a avançado | Português e inglês (varia) | Módulos de IA, Azure, dados e ferramentas Microsoft | Módulos gratuitos; certificações oficiais podem ter exame pago | [Treinamentos](https://learn.microsoft.com/training/) |
+
+## 7. Infraestrutura, redes e segurança
+
+| Instituição / responsável | Curso | Nível | Idioma | Conteúdo | Certificado | Link oficial |
+|---|---|---|---|---|---|---|
+| Curso em Vídeo | Linux | Iniciante | Português | Terminal, sistema Linux e comandos | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+| Curso em Vídeo | Redes de Computadores | Iniciante | Português | Conceitos de redes e comunicação | A confirmar na plataforma | [Cursos](https://www.cursoemvideo.com/cursos/) |
+| Cisco Networking Academy | Cursos introdutórios de redes e cibersegurança | Iniciante | Varia por curso | Redes, segurança, Python e fundamentos digitais | Verificar por curso | [NetAcad](https://www.netacad.com/) |
+
+## 8. Cursos e bootcamps com turmas abertas
+
+| Plataforma | O que procurar | Nível | Idioma | Certificado | Link |
+|---|---|---|---|---|---|
+| DIO | Bootcamps de Python, Java, back-end, dados, cloud e QA | Iniciante a avançado | Português | A plataforma informa certificados em programas elegíveis; confira o plano e o prazo | [Bootcamps](https://www.dio.me/bootcamp) |
+| Fundação Bradesco – Escola Virtual | Cursos de programação e TI | Iniciante | Português | Cursos gratuitos; verificar emissão e critérios do certificado por curso | [Escola Virtual](https://www.ev.org.br/) |
+
+## Canais do YouTube para complementar os cursos
+
+| Canal | Foco | Idioma | Link |
+|---|---|---|---|
+| Curso em Vídeo | Lógica, Python, HTML/CSS, Java, Linux e outros | Português | [YouTube](https://www.youtube.com/@CursoemVideo) |
+| freeCodeCamp.org | Cursos longos de linguagens, ferramentas e desenvolvimento | Inglês | [YouTube](https://www.youtube.com/@freecodecamp) |
+| Código Fonte TV | Conceitos, carreira, ferramentas e cultura de desenvolvimento | Português | [YouTube](https://www.youtube.com/@codigofontetv) |
+| Filipe Deschamps | Desenvolvimento, engenharia de software e tecnologia | Português | [YouTube](https://www.youtube.com/@FilipeDeschamps) |
+| Boson Treinamentos | Redes, hardware e fundamentos de TI | Português | [YouTube](https://www.youtube.com/@bosontreinamentos) |
+
+## Modelo para cadastrar um novo curso
+
+```markdown
+### Nome da área
+
+| Instituição | Curso | Nível | Idioma | Conteúdo | Certificado | Link |
+|---|---|---|---|---|---|---|
+| Instituição | Nome do curso | Iniciante | Português | Resumo dos assuntos | Gratuito / Pago / A confirmar | [Acessar](URL oficial) |
+```
+
+[Voltar para Cursos & Estudos](../README.md)
