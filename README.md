@@ -1,10 +1,13 @@
+<div align="center">
+  <img <img width="2048" height="768" alt="Banner tecnológico DEVAtlas com livros e código" src="https://github.com/user-attachments/assets/f32e5de2-0974-45c9-8a27-d0a2e1b9821c" />
 
-# 🧭 DevAtlas
+</div>
 
-### Seu mapa de programação, conhecimento e desenvolvimento.
+<div aling ='center">
+  Um espaço dedicado à organização de linguagens de programação, bibliotecas, frameworks, ferramentas, documentações e materiais de estudo.  
 
-Um espaço dedicado à organização de linguagens de programação, bibliotecas, frameworks, ferramentas, documentações e materiais de estudo.
-
+</div>
+  
 [![GitHub](https://img.shields.io/badge/GitHub-DEVAtlas-181717?style=for-the-badge&logo=github)](https://github.com/Luidhymnz/DevAtlas)
 ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
