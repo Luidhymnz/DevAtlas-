@@ -13,6 +13,20 @@
 
 ---
 
+## 📈 Evolução do DEVAtlas
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Luidhymnz/DevAtlas-/main/assets/evolution.svg"
+    alt="Gráfico de evolução do DEVAtlas"
+    width="80%"
+  />
+</p>
+
+<p align="center">
+  <sub>Atualizado automaticamente a cada nova atualização do repositório.</sub>
+</p>
+
 
 
 
