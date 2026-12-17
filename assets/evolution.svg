@@ -12,7 +12,7 @@ text{font-family:Arial,sans-serif}
 <line x1="45" y1="131.3" x2="425" y2="131.3" stroke="#293548" stroke-width="1"/>
 <line x1="45" y1="179.7" x2="425" y2="179.7" stroke="#293548" stroke-width="1"/>
 <line x1="45" y1="228.0" x2="425" y2="228.0" stroke="#293548" stroke-width="1"/>
-<polyline points="45.0,228.0 60.2,228.0 75.4,228.0 90.6,228.0 105.8,228.0 121.0,228.0 136.2,228.0 151.4,228.0 166.6,228.0 181.8,228.0 197.0,228.0 212.2,228.0 227.4,228.0 242.6,228.0 257.8,228.0 273.0,228.0 288.2,228.0 303.4,228.0 318.6,228.0 333.8,228.0 349.0,228.0 364.2,228.0 379.4,228.0 394.6,228.0 409.8,210.9 425.0,83.0" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="45.0,228.0 60.2,228.0 75.4,228.0 90.6,228.0 105.8,228.0 121.0,228.0 136.2,228.0 151.4,228.0 166.6,228.0 181.8,228.0 197.0,228.0 212.2,228.0 227.4,228.0 242.6,228.0 257.8,228.0 273.0,228.0 288.2,228.0 303.4,228.0 318.6,228.0 333.8,228.0 349.0,228.0 364.2,228.0 379.4,228.0 394.6,228.0 409.8,212.7 425.0,83.0" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="45.0" cy="228.0" r="2.5" fill="#38bdf8"/>
 <circle cx="60.2" cy="228.0" r="2.5" fill="#38bdf8"/>
 <circle cx="75.4" cy="228.0" r="2.5" fill="#38bdf8"/>
@@ -37,7 +37,7 @@ text{font-family:Arial,sans-serif}
 <circle cx="364.2" cy="228.0" r="2.5" fill="#38bdf8"/>
 <circle cx="379.4" cy="228.0" r="2.5" fill="#38bdf8"/>
 <circle cx="394.6" cy="228.0" r="2.5" fill="#38bdf8"/>
-<circle cx="409.8" cy="210.9" r="2.5" fill="#38bdf8"/>
+<circle cx="409.8" cy="212.7" r="2.5" fill="#38bdf8"/>
 <circle cx="425.0" cy="83.0" r="2.5" fill="#38bdf8"/>
 <text x="45.0" y="252" text-anchor="middle" class="muted">22/06</text>
 <text x="121.0" y="252" text-anchor="middle" class="muted">27/07</text>
@@ -45,7 +45,7 @@ text{font-family:Arial,sans-serif}
 <text x="273.0" y="252" text-anchor="middle" class="muted">05/10</text>
 <text x="349.0" y="252" text-anchor="middle" class="muted">09/11</text>
 <text x="425.0" y="252" text-anchor="middle" class="muted">14/12</text>
-<text x="45" y="280" class="value">Atual: 17</text>
+<text x="45" y="280" class="value">Atual: 19</text>
 <text x="475" y="35" class="title">Arquivos versionados</text>
 <text x="475" y="55" class="muted">Crescimento do conteúdo</text>
 <line x1="475" y1="83.0" x2="855" y2="83.0" stroke="#293548" stroke-width="1"/>
